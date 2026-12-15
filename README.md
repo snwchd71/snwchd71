@@ -6,6 +6,6 @@ Building [**Bimo**](https://getbimo.app), a calorie tracking iPhone app built ar
 
 Currently in iPhone beta via [TestFlight](https://getbimo.app/beta).
 
-Under the hood, Bimo is a React Native app on Supabase and PostgreSQL powered by a **multi-model AI system** rather than a single LLM wrapper. Separate models and routes handle real-time tool-calling chat (33 tools over an undoable data model), photo estimation, voice transcription, and background jobs for long-term memory, proactive check-ins, and weekly recaps—all behind fail-closed rate limits and per-user spend caps.
+Under the hood, Bimo is a React Native app on Supabase and PostgreSQL powered by a **multi-model AI system** rather than a single LLM wrapper. Separate models and routes handle real-time tool-calling chat (33 tools over an undoable data model), photo estimation, voice transcription, and background jobs for long-term memory, proactive check-ins, and weekly recaps.
 
 Prompt, tool, and model changes are benchmarked for accuracy, latency, and cost across automated chat, vision, and multi-day simulation harnesses before shipping.
