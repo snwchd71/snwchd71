@@ -1,6 +1,6 @@
 ### Hi, I'm Sebastian
 
-Building [**Bimo**](https://getbimo.app) — a calorie tracking iPhone app built around a proactive agentic chat interface where the agent can do everything for you, from logging meals by text, voice, or photo to managing edits, goals, and check-ins.
+Building [**Bimo**](https://getbimo.app), a calorie tracking iPhone app built around a proactive agentic chat interface where the agent can do everything for you, from logging meals by text, voice, or photo to managing edits, goals, and check-ins.
 
 <a href="https://getbimo.app"><img src="https://getbimo.app/og/en.jpg" alt="Bimo" width="520" /></a>
 
